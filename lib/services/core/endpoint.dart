@@ -1,9 +1,5 @@
 class Endpoints {
-  static const String baseUrl =
-      // 'https://overrigged-botanically-lila.ngrok-free.dev';
-      // "https://babylike-unrotary-apollo.ngrok-free.dev";
-      // "http://10.10.13.60:8090";
-      "https://api.jetofamerica.com";
+  static const String baseUrl = "https://api.jetofamerica.com";
 
   // --- Auth Endpoints ---
   static const String login = '/accounts/auth/api/login/';

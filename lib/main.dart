@@ -1,10 +1,14 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_stripe/flutter_stripe.dart';
+import 'package:get/get.dart';
 import 'package:get/get_navigation/get_navigation.dart';
+import 'package:get/state_manager.dart';
 import 'package:get_storage/get_storage.dart';
+import 'package:jets_of_america/controllers/homeScreen/homeControler.dart';
 import 'package:jets_of_america/firebase_options.dart';
 import 'package:jets_of_america/utils/appColors.dart';
 import 'package:jets_of_america/views/bottomNavigationBar/homeScreen/homeScreen.dart';
@@ -30,10 +34,11 @@ void main() async {
   Stripe.publishableKey =
       'pk_test_51S7Im3Jy6xrDDgiXC5uPZDKkBZLViVOYxTnDA1KogrPMXyHDORSLuUA8QF0sC6BywuxzP4bNYsqvRlZSN4fMIoEw00V4oMIlRs';
 
+  await dotenv.load(fileName: "lib/services/env/keys.env");
   await Stripe.instance.applySettings();
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   await GetStorage.init();
-
+  Get.put(HomeControler());
   runApp(const MyApp());
 }
 

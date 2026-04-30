@@ -1,8 +1,13 @@
 import 'dart:convert';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_instance/src/extension_instance.dart';
 import 'package:http/http.dart' as http;
+import 'package:jets_of_america/controllers/homeScreen/homeControler.dart';
 
 void main() async {
-  const apiToken = "ZbaQ59c57S7K00impjnhBof3R5sqEGskaIAF";
+  final HomeControler _homecontroler = Get.find<HomeControler>();
+  final String apiToken = _homecontroler.apiToken;
+  // const apiToken = "SpPqhOCm5XVDDSEgQKv7LSb9sKnUqSt8rdkr";
 
   // Test charter_searches with minimal parameters
   print('Testing charter_searches with minimal params...');

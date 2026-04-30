@@ -1,8 +1,13 @@
 import 'dart:convert';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_instance/src/extension_instance.dart' show Inst;
 import 'package:http/http.dart' as http;
+import 'package:jets_of_america/controllers/homeScreen/homeControler.dart';
 
 class PricingService {
-  static const String _apiToken = "ZbaQ59c57S7K00impjnhBof3R5sqEGskaIAF";
+  // static const String _apiToken = "SpPqhOCm5XVDDSEgQKv7LSb9sKnUqSt8rdkr";
+  static final HomeControler _homecontroler = Get.find<HomeControler>();
+  static final String _apiToken = _homecontroler.apiToken;
   static const String _baseUrl = "https://api.aviapages.com/v3/charter_prices/";
 
   Future<Map<String, dynamic>?> getCharterPrice({

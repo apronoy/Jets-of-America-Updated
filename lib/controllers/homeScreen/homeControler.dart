@@ -44,7 +44,7 @@ class HomeControler extends GetxController {
 
   // airport api call ...
 
-  final String apiToken = "ZbaQ59c57S7K00impjnhBof3R5sqEGskaIAF";
+  final String apiToken = "SpPqhOCm5XVDDSEgQKv7LSb9sKnUqSt8rdkr";
 
   RxList availableAirports = <String>[].obs;
   var isAirportLoading = false.obs;

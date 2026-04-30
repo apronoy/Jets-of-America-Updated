@@ -1,12 +1,17 @@
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_instance/src/extension_instance.dart';
 import 'package:http/http.dart' as http;
+import 'package:jets_of_america/controllers/homeScreen/homeControler.dart';
 import 'package:jets_of_america/services/core/endpoint.dart';
 import 'package:jets_of_america/services/model/smartJetAcces/smartJetAccessModel.dart';
 import 'package:jets_of_america/utils/json_parsers.dart' as parser;
 
 class SmartJetAccessService {
-  static const String _apiKey = 'ZbaQ59c57S7K00impjnhBof3R5sqEGskaIAF';
+  static final HomeControler _homecontroler = Get.find<HomeControler>();
+  final String _apiKey = _homecontroler.apiToken;
+  // static const String _apiKey = 'SpPqhOCm5XVDDSEgQKv7LSb9sKnUqSt8rdkr';
 
   Future<AvailabilityResponse?> fetchAvailabilities({String? nextUrl}) async {
     try {
