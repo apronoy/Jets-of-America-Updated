@@ -1,48 +1,56 @@
 {
   "project_info": {
-    "project_number": "502014633172",
-    "project_id": "jetsofamerica-170d3",
-    "storage_bucket": "jetsofamerica-170d3.firebasestorage.app"
+    "project_number": "700434482628",
+    "project_id": "jet-of-america",
+    "storage_bucket": "jet-of-america.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:502014633172:android:67c8a14d9f0f1393814741",
+        "mobilesdk_app_id": "1:700434482628:android:e903ac48850ffa96d8d091",
         "android_client_info": {
-          "package_name": "com.jetofamerica.app"
+          "package_name": "com.ovationapp.social"
         }
       },
       "oauth_client": [
         {
-          "client_id": "502014633172-ubc6gs74tlasokfkrvvq7v5ssrnmebb1.apps.googleusercontent.com",
+          "client_id": "700434482628-6kbjbv46b27fprcfoj36of3jld5dpnle.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.jetofamerica.app",
+            "package_name": "com.ovationapp.social",
+            "certificate_hash": "8c13281d0020b97d0bdc2f1a3af379012400833d"
+          }
+        },
+        {
+          "client_id": "700434482628-q37q3bjhdej3j4nauknvsr4q9ffn3pge.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ovationapp.social",
             "certificate_hash": "40ae8c63ec6115e9cf05fe4de7af338043fa5f98"
           }
         },
         {
-          "client_id": "502014633172-9l86ctdhakt86bnq6qodb2aecabm86vs.apps.googleusercontent.com",
+          "client_id": "700434482628-6boefggipaulk2abqhoqlp7dcsnsdqci.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDdCFF1NGFmpQ8x6hCEkfHQjSVLYSw8Gks"
+          "current_key": "AIzaSyAsXt_SCnL1vNEN02fd8rIVodo-mMTohMg"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "502014633172-9l86ctdhakt86bnq6qodb2aecabm86vs.apps.googleusercontent.com",
+              "client_id": "700434482628-6boefggipaulk2abqhoqlp7dcsnsdqci.apps.googleusercontent.com",
               "client_type": 3
             },
             {
-              "client_id": "502014633172-hfouff6g5erctjjhsstbhk9n64er19ar.apps.googleusercontent.com",
+              "client_id": "700434482628-ugrbijokshss2f2mf5qm4esubtspkbtc.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.example.jetsOfAmerica"
+                "bundle_id": "com.ovationapp.social"
               }
             }
           ]

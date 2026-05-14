@@ -5,8 +5,6 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_stripe/flutter_stripe.dart';
 import 'package:get/get.dart';
-import 'package:get/get_navigation/get_navigation.dart';
-import 'package:get/state_manager.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:jets_of_america/controllers/homeScreen/homeControler.dart';
 import 'package:jets_of_america/firebase_options.dart';
@@ -36,7 +34,17 @@ void main() async {
 
   await dotenv.load(fileName: "lib/services/env/keys.env");
   await Stripe.instance.applySettings();
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  try {
+    if (Firebase.apps.isEmpty) {
+      await Firebase.initializeApp(
+        options: DefaultFirebaseOptions.currentPlatform,
+      );
+    }
+  } on FirebaseException catch (e) {
+    if (e.code != 'duplicate-app') {
+      rethrow;
+    }
+  }
   await GetStorage.init();
   Get.put(HomeControler());
   runApp(const MyApp());

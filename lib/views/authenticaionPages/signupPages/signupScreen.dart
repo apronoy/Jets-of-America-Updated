@@ -157,8 +157,8 @@ class SignupScreen extends StatelessWidget {
                             side: BorderSide(
                               color: Appcolors.whiteColor.withOpacity(0.9),
                             ),
-                            fillColor: MaterialStateColor.resolveWith((state) {
-                              if (state.contains(MaterialState.selected)) {
+                            fillColor: WidgetStateColor.resolveWith((state) {
+                              if (state.contains(WidgetState.selected)) {
                                 return Appcolors.whiteColor.withOpacity(0.15);
                               }
                               return Appcolors.iconColor;
@@ -267,14 +267,14 @@ class SignupScreen extends StatelessWidget {
     Map<String, String> allCountries = Countrycode().CountryCode;
     Map<String, String> uniqueCountries = {};
     Set<String> seenCodes = {};
-    
+
     allCountries.forEach((country, code) {
       if (!seenCodes.contains(code)) {
         uniqueCountries[country] = code;
         seenCodes.add(code);
       }
     });
-    
+
     return uniqueCountries.entries.toList();
   }
 
@@ -338,10 +338,12 @@ class SignupScreen extends StatelessWidget {
               children: [
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 10.0),
-                  child: Icon(Icons.phone_outlined, 
-                    color: Appcolors.whiteColor.withOpacity(0.4)),
+                  child: Icon(
+                    Icons.phone_outlined,
+                    color: Appcolors.whiteColor.withOpacity(0.4),
+                  ),
                 ),
-               
+
                 SizedBox(
                   width: 130,
                   child: Obx(
@@ -354,7 +356,9 @@ class SignupScreen extends StatelessWidget {
                         return DropdownMenuItem<String>(
                           value: entry.value,
                           child: Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: 4.0),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 4.0,
+                            ),
                             child: Text(
                               '${entry.key} ${entry.value}',
                               style: TextStyle(
@@ -373,20 +377,23 @@ class SignupScreen extends StatelessWidget {
                             (entry) => entry.value == newValue,
                             orElse: () => MapEntry('', ''),
                           );
-                          controller.setCountryCode(newValue, selectedCountry.key);
+                          controller.setCountryCode(
+                            newValue,
+                            selectedCountry.key,
+                          );
                         }
                       },
                     ),
                   ),
                 ),
-                
+
                 Container(
                   height: 30,
                   width: 1,
                   color: Appcolors.whiteColor.withOpacity(0.2),
                   margin: const EdgeInsets.symmetric(horizontal: 8.0),
                 ),
-               
+
                 Expanded(
                   child: TextField(
                     controller: controller.phone,

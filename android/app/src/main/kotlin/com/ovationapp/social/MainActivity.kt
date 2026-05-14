@@ -1,4 +1,4 @@
-package com.jetofamerica.app
+package com.ovationapp.social
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

@@ -764,11 +764,13 @@ class HomeTabBar extends StatelessWidget {
               onSurface: Colors.white, // Calendar text color
               surface: Colors.black, // Background color for the dialog
             ),
-            dialogBackgroundColor: const Color(0xFF1E1E1E),
             textButtonTheme: TextButtonThemeData(
               style: TextButton.styleFrom(
                 foregroundColor: Colors.white, // OK/Cancel buttons color
               ),
+            ),
+            dialogTheme: DialogThemeData(
+              backgroundColor: const Color(0xFF1E1E1E),
             ),
           ),
           child: child!,

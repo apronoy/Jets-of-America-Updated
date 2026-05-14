@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
-import 'package:get/instance_manager.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:jets_of_america/utils/appColors.dart';
 import 'package:jets_of_america/views/authenticaionPages/forget_password/forgot_password_screen.dart';

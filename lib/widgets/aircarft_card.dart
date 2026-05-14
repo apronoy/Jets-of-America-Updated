@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:jets_of_america/services/network_service.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:get/get_core/get_core.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:jets_of_america/utils/appColors.dart';
 import 'package:jets_of_america/views/bottomNavigationBar/homeScreen/inside_jets/jet_details.dart';

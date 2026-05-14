@@ -280,7 +280,7 @@ class _SettingsPageState extends State<SettingsPage> {
             child: Switch(
               value: value,
               onChanged: onChanged,
-              activeColor: Colors.white70,
+              activeThumbColor: Colors.white70,
               inactiveTrackColor: Colors.white,
             ),
           ),
@@ -335,7 +335,7 @@ class _SettingsPageState extends State<SettingsPage> {
               value: value,
               onChanged: onChanged,
               inactiveTrackColor: Colors.white,
-              activeColor: Colors.white70,
+              activeThumbColor: Colors.white70,
             ),
           ),
         ],

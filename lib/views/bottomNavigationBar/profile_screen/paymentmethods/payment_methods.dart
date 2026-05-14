@@ -5,9 +5,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:jets_of_america/controllers/booked_flight_controller.dart';
 import 'package:jets_of_america/utils/appColors.dart';
 import 'package:jets_of_america/views/bottomNavigationBar/homeScreen/widgets/appBar.dart';
-import 'package:jets_of_america/models/booked_flight_model.dart';
 import 'package:jets_of_america/widgets/flight_card.dart';
-import 'package:intl/intl.dart';
 
 class Booked_flight extends StatelessWidget {
   Booked_flight({super.key});
